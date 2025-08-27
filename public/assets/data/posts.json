@@ -1,0 +1,26 @@
+ [
+  {
+    "img": "./assets/img/bird1.png",
+    "name": "Birdi",
+    "time": "Vor 5 Minuten",
+    "text": "Lorem"
+  },
+  {
+    "img": "./assets/img/bird2.png",
+    "name": "Kunigunde",
+    "time": "Vor 10 Minuten",
+    "text": "bla bla bla"
+  },
+  {
+    "img": "./assets/img/jd3.jpeg",
+    "name": "Peter",
+    "time": "Vor 2 Stunden",
+    "text": "Wunderschöne Tag heute!"
+  },
+  {
+    "img": "./assets/img/jd4.jpeg",
+    "name": "Hans",
+    "time": "Vor 4 Stunden",
+    "text": "Scheiss Tag!!!"
+  }
+]
